@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover">
 <meta name="theme-color" content="#040711">
-<meta name="description" content="星象圣诞树。在十二枚水晶里，收藏一年的光。">
-<title>星象圣诞树 — Celestial Christmas Tree 2026</title>
+<meta name="description" content="星空圣诞树 · Starry Christmas Tree — 用十二张照片、一段音乐和一封信，做一张可以旋转的 3D 圣诞贺卡。Turn twelve photos, a song and a letter into an interactive 3D Christmas card.">
+<title>星空圣诞树 — Starry Christmas Tree 2026</title>
 <script id="memories-config">
 /* ✦ 只改这里就能定制这棵树。每条记录对应一枚水晶。
    src 可以写 "photos/january.jpg"（部署时连同照片目录一起上传），
@@ -3654,13 +3654,13 @@ html:lang(en) {
 <noscript>
   <div style="position:fixed;inset:0;display:grid;place-content:center;z-index:2147483647;padding:28px;background:#040711;color:#F3D59B;text-align:center;line-height:1.8">
     <p style="font-size:26px">✦</p>
-    <p>请保存完整的 HTML 文件，在启用 JavaScript 的浏览器中打开，点亮星象圣诞树。</p>
+    <p>请保存完整的 HTML 文件，在启用 JavaScript 的浏览器中打开，点亮星空圣诞树。</p>
     <p lang="en">Save this HTML file and open it in a browser with JavaScript enabled to light up the Christmas tree.</p>
   </div>
 </noscript>
-<canvas id="world" tabindex="0" aria-label="星象圣诞树，拖动旋转，滚轮或双指缩放"></canvas>
+<canvas id="world" tabindex="0" aria-label="星空圣诞树，拖动旋转，滚轮或双指缩放"></canvas>
 <div id="curtain"><div class="loader" role="status" aria-label="正在装配星轨仪">✧</div></div>
-<header id="mast"><h1>星象圣诞树</h1><div class="issue">Celestial Christmas Tree <b>✦</b> 2026</div></header>
+<header id="mast"><h1>星空圣诞树</h1><div class="issue">Starry Christmas Tree <b>✦</b> 2026</div></header>
 <div id="toast" role="status" aria-live="polite"></div>
 <!-- 控制与图标均内嵌。每个操作有可访问名称，触屏无需悬停。 -->
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -3764,7 +3764,7 @@ html:lang(en) {
       <svg><use href="#i-arc" /></svg><span>自动环绕 · 已开启</span><i aria-hidden="true"></i>
     </button>
   </div>
-  <nav id="tools" class="floating" aria-label="星象圣诞树控制栏">
+  <nav id="tools" class="floating" aria-label="星空圣诞树控制栏">
     <button
       aria-controls="song-panel"
       id="music"
@@ -4108,14 +4108,14 @@ html:lang(en) {
   </button>
   <h2 id="print-title">记忆海报</h2>
   <div id="cover-shell">
-    <span id="working">正在冲印星光…</span><img id="poster-preview" alt="星象圣诞树 2026 记忆海报" hidden />
+    <span id="working">正在冲印星光…</span><img id="poster-preview" alt="星空圣诞树 2026 记忆海报" hidden />
   </div>
   <p id="print-info" class="fine"></p>
   <div class="actions">
     <button id="print-exit" class="outline">返回</button
     ><button id="share-file" class="outline" hidden>
       <svg><use href="#i-share" /></svg>分享</button
-    ><a class="gold" download="星象圣诞树-2026.png" id="download-poster"
+    ><a class="gold" download="星空圣诞树-2026.png" id="download-poster"
       ><svg><use href="#i-save" /></svg>保存海报</a
     >
   </div>
@@ -4496,11 +4496,11 @@ const phrases = {
   星尘潮汐: 'Stardust',
   星瀑: 'Falls',
   星签: 'Wish',
-  星象圣诞树: 'Celestial Christmas Tree',
-  '星象圣诞树 2026 记忆海报': 'Celestial Christmas Tree 2026 poster',
-  星象圣诞树控制栏: 'Christmas tree controls',
-  '星象圣诞树，拖动旋转，滚轮或双指缩放':
-    'Celestial Christmas Tree. Drag to orbit and pinch or scroll to zoom.',
+  星空圣诞树: 'Starry Christmas Tree',
+  '星空圣诞树 2026 记忆海报': 'Starry Christmas Tree 2026 poster',
+  星空圣诞树控制栏: 'Christmas tree controls',
+  '星空圣诞树，拖动旋转，滚轮或双指缩放':
+    'Starry Christmas Tree. Drag to orbit and pinch or scroll to zoom.',
   智能选段: 'Find highlight',
   暮光星云紫: 'Twilight',
   暮紫: 'Violet',
@@ -4643,14 +4643,14 @@ const phrases = {
     'Paste a direct link to an audio file. For Apple Music, use the Songs tab.',
   '起点已调整。点「智能选段」回到推荐位置。':
     'Start adjusted. Tap Find highlight to restore the suggested clip.',
-  '星象圣诞树 · 2026': 'Celestial Christmas Tree · 2026',
+  '星空圣诞树 · 2026': 'Starry Christmas Tree · 2026',
   '请长按海报保存到相册后发送。': 'Press and hold the poster to save and send it.',
   '致  ': 'Dear ',
   送给你: 'For you',
   祝福海报: 'Christmas card',
   '正在生成 1080 × 1920 高清封面': 'Creating a 1080 × 1920 poster',
-  '星象圣诞树-祝福海报.png': 'Celestial-Christmas-Card.png',
-  '星象圣诞树-2026.png': 'Celestial-Christmas-Tree.png',
+  '星空圣诞树-祝福海报.png': 'Starry-Christmas-Card.png',
+  '星空圣诞树-2026.png': 'Starry-Christmas-Tree.png',
   长按海报保存到相册: 'Press and hold to save the image',
   保存原图后可发送给朋友: 'Save this image to share it',
   '网址太长，已用星象罗盘装饰。': 'The link is too long for a QR code.',
@@ -11252,7 +11252,7 @@ function personalHTML(forFriend = false) {
     .replace(
       /<title>[^<]*<\/title>/,
       '<title>' +
-        (englishCopy ? 'Celestial Christmas Tree · 2026' : '星象圣诞树 — Celestial Christmas Tree 2026') +
+        (englishCopy ? 'Starry Christmas Tree · 2026' : '星空圣诞树 — Starry Christmas Tree 2026') +
         '</title>'
     );
 }
@@ -11268,8 +11268,8 @@ function saveStandalone(forFriend = false) {
     const link = D.createElement('a');
     link.href = URL.createObjectURL(blob);
     link.download = forFriend
-      ? cardText('星象圣诞树-送给你.html', 'Celestial-Christmas-Card.html')
-      : t('星象圣诞树-可编辑版.html', 'Celestial-Christmas-Tree-Editor.html');
+      ? cardText('星空圣诞树-送给你.html', 'Starry-Christmas-Card.html')
+      : t('星空圣诞树-可编辑版.html', 'Starry-Christmas-Tree-Editor.html');
     body.append(link);
     link.click();
     link.remove();
@@ -12075,7 +12075,7 @@ async function shareCover() {
   // Web Share 只能由收件人或作者实际点按钮唤起。未支持文件分享时保留长按和下载。
   if (!posterFile || !navigator.share) return;
   try {
-    await navigator.share({ files: [posterFile], title: tr('星象圣诞树 · 2026') });
+    await navigator.share({ files: [posterFile], title: tr('星空圣诞树 · 2026') });
   } catch (err) {
     if (err.name !== 'AbortError') notice(tr('请长按海报保存到相册后发送。'));
   }
@@ -12261,16 +12261,16 @@ function coverArt(fortune = -1) {
   if (en) {
     g.font = '59px Astrolabe,Georgia,serif';
     g.textAlign = 'center';
-    g.fillText('Celestial Christmas Tree', 540, 175, 930);
+    g.fillText('Starry Christmas Tree', 540, 175, 930);
     g.fillStyle = gold;
     g.font = '22px Astrolabe, Georgia, serif';
     lettered(g, 'WINTER SOLSTICE', 540, 236, 8);
   } else {
     g.font = '76px Winter,"Songti SC",serif';
-    lettered(g, '星象圣诞树', 540, 178, 23);
+    lettered(g, '星空圣诞树', 540, 178, 23);
     g.fillStyle = gold;
     g.font = '22px Astrolabe, Georgia, serif';
-    lettered(g, 'CELESTIAL CHRISTMAS TREE', 540, 238, 7.6);
+    lettered(g, 'STARRY CHRISTMAS TREE', 540, 238, 7.6);
   }
   // 极细裁切标记和版心线，保留底部的安全边距。
   g.strokeStyle = tint + '96';
@@ -12352,7 +12352,7 @@ async function makePoster(fortune = -1) {
       canvasPost.toBlob((v) => (v ? res(v) : rej(new Error('无法编码图像'))), 'image/png')
     );
     if (coverURL) URL.revokeObjectURL(coverURL);
-    a.download = fortune === -2 ? tr('星象圣诞树-祝福海报.png') : tr('星象圣诞树-2026.png');
+    a.download = fortune === -2 ? tr('星空圣诞树-祝福海报.png') : tr('星空圣诞树-2026.png');
     prepareFile(file, a.download);
     a.href = img.src = coverURL = URL.createObjectURL(file);
     a.removeAttribute('aria-disabled');
@@ -13142,14 +13142,14 @@ function rememberShell() {
 }
 function localShell() {
   D.documentElement.lang = english ? 'en' : 'zh-CN';
-  D.title = t('星象圣诞树 — Celestial Christmas Tree 2026', 'Celestial Christmas Tree · 2026');
+  D.title = t('星空圣诞树 — Starry Christmas Tree 2026', 'Starry Christmas Tree · 2026');
   body.classList.toggle('received', received);
   for (const { node, raw, key } of interfaceText)
     if (node.isConnected) node.nodeValue = raw.replace(key, tr(key));
   for (const { el, key, raw } of interfaceAttr) el.setAttribute(key, tr(raw));
   $('language').textContent = t('EN', '中文');
   $('language').setAttribute('aria-label', t('Switch to English', '切换到中文'));
-  D.querySelector('#mast .issue').firstChild.nodeValue = t('Celestial Christmas Tree ', 'Winter Solstice ');
+  D.querySelector('#mast .issue').firstChild.nodeValue = t('Starry Christmas Tree ', 'Winter Solstice ');
   audienceNames.splice(
     0,
     4,
